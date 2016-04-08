@@ -7,7 +7,7 @@ You will need `arm-none-eabi-gcc` toolchain to cross-compile. To build, [type](h
     > ./configure --target arm-none-eabi --disable-newlib-supplied-syscalls
     > make
 
-On my system, it fails running `makeinfo` in `./etc/Makefile` because it is not installed. To overcome this, change `all: info` to `info` on line 66, to avoid building the documents. Anyway, they are not important.
+On my system, it fails running `makeinfo` in `./etc/Makefile` because it is not installed. To overcome this, change `all: info` to `info` on line 66, to avoid building Newlib documentations. Anyway, they are not important.
 
 # Installing GCC ARM Cross-Compiler
 
